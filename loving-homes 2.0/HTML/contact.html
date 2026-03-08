@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Loving Homes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../CSS/styles.css" />
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+  <main class="section">
+    <div class="container">
+      <div class="section-title reveal">
+        <p class="eyebrow">Contact Us</p>
+        <h1>We Are Here to Help</h1>
+      </div>
+      <div class="grid-2">
+        <article class="card feature-card reveal">
+          <h3>Contact Information</h3>
+          <p><strong>Phone:</strong> +852 3000 8899</p>
+          <p><strong>Email:</strong> hello@lovinghomes.hk</p>
+          <p><strong>Address:</strong> 15 Harbour View Road, Hong Kong</p>
+          <p><strong>Opening Hours:</strong> Monday - Sunday, 8:00 AM - 8:00 PM</p>
+        </article>
+        <article class="card feature-card reveal">
+          <form data-success-target="contact-success">
+            <div><label for="contact-name">Name</label><input id="contact-name" required /></div>
+            <div><label for="contact-email">Email</label><input id="contact-email" type="email" required /></div>
+            <div><label for="contact-phone">Phone (optional)</label><input id="contact-phone" /></div>
+            <div><label for="contact-message">Message</label><textarea id="contact-message" required></textarea></div>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+          </form>
+          <div class="success-message" id="contact-success">Thank you! Your message has been sent successfully.</div>
+        </article>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../JS/main.js"></script>
+</body>
+</html>

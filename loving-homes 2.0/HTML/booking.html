@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking | Loving Homes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../CSS/styles.css" />
+</head>
+<body data-page="booking">
+  <div id="site-header"></div>
+  <main class="section">
+    <div class="container">
+      <div class="section-title reveal">
+        <p class="eyebrow">Booking Request</p>
+        <h1>Request a Stay at Loving Homes</h1>
+      </div>
+      <div class="booking-page-layout">
+        <article class="card feature-card reveal booking-form-panel">
+          <form data-success-target="booking-success" id="booking-form">
+            <div class="form-grid">
+              <div><label for="full-name">Full Name</label><input id="full-name" name="full-name" required /></div>
+              <div><label for="email">Email Address</label><input id="email" name="email" type="email" required /></div>
+              <div><label for="phone">Phone Number</label><input id="phone" name="phone" required /></div>
+              <div><label for="package">Select Package</label><select id="package" name="package" required><option value="">Choose package</option><option value="daily">Daily Package</option><option value="classic">Classic Package</option><option value="premium">Premium Package</option></select></div>
+              <div><label for="start-date">Start Date</label><input id="start-date" name="start-date" type="date" required /></div>
+              <div><label for="stay-days">Number of Days</label><input id="stay-days" name="stay-days" type="number" min="1" value="1" required /></div>
+            </div>
+            <div><label for="message">Message</label><textarea id="message" name="message" placeholder="Share any details about your dog and stay request"></textarea></div>
+            <button class="btn btn-primary" type="submit">Submit Booking Request</button>
+          </form>
+          <div class="success-message" id="booking-success">Thank you! Your booking request has been submitted successfully.</div>
+        </article>
+
+        <article class="card feature-card reveal booking-summary-panel booking-summary-card">
+          <h3>How Booking Works</h3>
+          <p>Submit your request and our team will contact you to confirm availability and complete arrangements.</p>
+          <p><strong>Note:</strong> This form sends a booking request only and does not provide instant confirmation.</p>
+          <div class="booking-summary-values is-hidden" id="booking-summary-values">
+            <div class="booking-summary-line"><span>Number of Days</span><strong id="summary-days">-</strong></div>
+            <div class="booking-summary-line"><span>Total Before Tax</span><strong id="summary-subtotal">-</strong></div>
+            <div class="booking-summary-line"><span>Tax / Fees</span><strong id="summary-tax">-</strong></div>
+            <div class="booking-summary-line booking-summary-total"><span>Final Total</span><strong id="summary-total">-</strong></div>
+          </div>
+          <p class="booking-summary-hint" id="summary-hint">Select package, start date, and number of days to view total.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../JS/main.js"></script>
+</body>
+</html>
